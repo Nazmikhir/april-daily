@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:30:01",
+ "updated": "2026-12-04T11:00:01",
  "tabs": {
   "briefing": {
    "date": "2026-12-04",
@@ -10,21 +10,21 @@
    "items": [
     {
      "n": 1,
-     "title": "Ada satu perubahan senyap dalam mesyuarat kita tahun ni. Bot AI dah masuk dan semua orang ",
-     "text": "Ada satu perubahan senyap dalam mesyuarat kita tahun ni. Bot AI dah masuk dan semua orang dah terima ia ada.\n\nData minggu 16 November 2026: 78% organisasi dah guna sekurang-kurangnya satu app AI meeting, naik dari 73.9% setahun lalu. Granola paling mengejut, dari 8.9% ke 27.1% organisasi dalam masa setahun. Plaud pun dari 12.6% ke 29.1%. Otter pula turun dari 36.3% ke 30%.\n\nDi US pula, 1 dalam 3 pekerja bergaji (33.4%) pernah ada notetaker AI dalam mesyuarat mereka tahun 2026.\n\nKalau bos tiba-tiba kata \"mesyuarat ni direkod oleh AI\", itu dah bukan berita besar.\n\n#produktiviti #AITools",
-     "card": "assets/2026-12-04/card-1.jpg"
+     "title": "So, 2026 hampir habis — masa untuk tengok balik stack automation.",
+     "text": "So, 2026 hampir habis — masa untuk tengok balik stack automation.\n\nRamai tahun ni beli \"AI agent yang buat semua\". Tapi dalam Stack Overflow Developer Survey 2026, antara developer yang guna workflow automation tahun lepas: Make 39%, n8n 33%, Zapier 19%. Cuma 26.2% developer yang guna AI agents atau automated workflows.\n\nDan dalam thread r/Entrepreneur bulan Disember (100 upvotes): \"The ones that stuck were the boring ones. The flashy AI does everything tools mostly ended up...\"\n\nKesimpulannya: alat yang kekal bukan yang paling pintar — tapi yang paling jimat masa.\n\nAutomation mana dalam stack korang yang masih \"bayar gaji\" sendiri?\n\n#AIAgents #Automation",
+     "card": null
     },
     {
      "n": 2,
-     "title": "Desember memang bulan Wrapped. Spotify Wrapped 2026 dah drop pada 2 Disember. Tapi dalam c",
-     "text": "Desember memang bulan Wrapped. Spotify Wrapped 2026 dah drop pada 2 Disember. Tapi dalam calendar pun ada \"wrapped\" sendiri yang kita jarang tengok balik.\n\nAngka tahun 2026: pekerja pengetahuan purata ada 21.7 mesyuarat setiap minggu (Laxis). Purata pula 15.8 jam seminggu dihabiskan dalam mesyuarat (Reclaim.ai), dan 69.9% menghabiskan 10 jam atau lebih setiap minggu. Sebanyak 76% kata mereka berasa penat pada hari yang sarat dengan mesyuarat.\n\nOwl Labs pula mendapati 38% pekerja di US mengalami meeting fatigue: 45% kata mesyuarat terlalu panjang, 41% kata terlalu banyak, dan 39% kata ia sebenarnya boleh jadi email sahaja.\n\nSebelum cuti tahun baru: berapa jam minggu ini yang betul-betul memberikan hasil?\n\n#deepwork #meeting",
-     "card": "assets/2026-12-04/card-2.jpg"
+     "title": "Menariknya, ramai kata coding agents akan \"bunuh\" n8n. Data 2026 kata sebaliknya.",
+     "text": "Menariknya, ramai kata coding agents akan \"bunuh\" n8n. Data 2026 kata sebaliknya.\n\nn8n tumbuh 6x users dan 10x revenue dalam 2025. Setakat 3 Disember 2026, repo GitHub-nya ada 212,916 stars — #6 dalam carta AI GitHub — dan 100M+ Docker pulls. Selepas pelaburan strategik SAP Mei 2026, valuation mencecah $5.2 bilion. ARR dah lepasi $100M dan syarikat dah profitable (CEO, September 2026), dengan 1.7 juta monthly builders dan 1,400+ enterprise customers. Menjelang akhir 2025, lebih 80% workflow di platform melibatkan fitur AI.\n\nDan yang paling saya suka: Community Edition self-host adalah free dengan unlimited executions. VPS kecil €4–12 sebulan; kalau pilih cloud, Starter €20 dan Pro €50 sebulan.\n\nPendek kata, free self-host dulu — naik pangkat bila betul-betul perlu.\n\nNak bina apa dengan n8n tahun ni?\n\n#n8n #OpenSource",
+     "card": null
     },
     {
      "n": 3,
-     "title": "Tahun 2026 nampaknya tahun unsubscribe. Menurut Zuora, 47% pengguna dah cancel sekurang-ku",
-     "text": "Tahun 2026 nampaknya tahun unsubscribe. Menurut Zuora, 47% pengguna dah cancel sekurang-kurangnya satu langganan tahun ini, naik dari 31% pada 2024. Sebanyak 41% pula mengaku rasa subscription fatigue, dan 42% masih membayar untuk servis yang sudah tidak digunakan.\n\nTapi ada satu kategori yang paling tahan bertahan: app produktiviti. Kadar pembatalan untuk SaaS dan tools produktiviti paling rendah pada 22% berbanding kategori lain.\n\nSebabnya masuk akal. Pekerja hanya dapat 2 hingga 3 jam masa fokus betul-betul (deep work) setiap hari (laporan Hubstaff 2026 merangkumi lebih 140,000 pekerja), dan context switching boleh memakan sehingga 40% daripada masa produktif kita (APA). Tools yang betul-betul menjimatkan masa itulah yang orang kekalkan.\n\nSebelum tahun baru bermula, audit langganan anda. Kalau ia tidak menjimatkan masa atau tidak memberikan hasil, ia calon untuk di-cancel.\n\n#produktiviti #yearend",
-     "card": "assets/2026-12-04/card-3.jpg"
+     "title": "So, 38% perniagaan Malaysia dah guna AI secara konsisten pada 2026 — naik dari 27% pada 20",
+     "text": "So, 38% perniagaan Malaysia dah guna AI secara konsisten pada 2026 — naik dari 27% pada 2025 (kajian AWS/Strand Partners, Ogos 2026). Tapi 67% daripadanya masih guna AI untuk basic tasks sahaja, dan cuma 16% ada strategi AI formal. Budget 2027 pula memperuntukkan RM30 juta melalui MDEC untuk bantu 4,000 MSME adop AI.\n\nTapi ada satu lagi realiti: menurut Axios (Disember 2026), 99% syarikat yang guna AI agents pernah alami failure atau near-miss dalam setahun. 53% pula pernah ada insiden signifikan — dedahan data, privacy, atau tindakan yang salah. Kajian Nylas Disember 2026 (1,026 responden): 54% kata agent pernah buat silap di organisasi mereka dalam 90 hari lepas.\n\nContoh paling jelas: September 2026, satu agent akaun (Mandiant) membuat lebih 15,000 panggilan API dalam sejam — menjana bil cloud kira-kira $50,000.\n\nThe real question is: sebelum bagi agent akses ke production, guardrail apa yang wajib ada?\n\n#AIAgents #MSME",
+     "card": null
     }
    ]
   },
