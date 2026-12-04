@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:00:01",
+ "updated": "2026-12-04T11:30:01",
  "tabs": {
   "briefing": {
    "date": "2026-12-04",
@@ -10,21 +10,21 @@
    "items": [
     {
      "n": 1,
-     "title": "So, 2026 hampir habis — masa untuk tengok balik stack automation.",
-     "text": "So, 2026 hampir habis — masa untuk tengok balik stack automation.\n\nRamai tahun ni beli \"AI agent yang buat semua\". Tapi dalam Stack Overflow Developer Survey 2026, antara developer yang guna workflow automation tahun lepas: Make 39%, n8n 33%, Zapier 19%. Cuma 26.2% developer yang guna AI agents atau automated workflows.\n\nDan dalam thread r/Entrepreneur bulan Disember (100 upvotes): \"The ones that stuck were the boring ones. The flashy AI does everything tools mostly ended up...\"\n\nKesimpulannya: alat yang kekal bukan yang paling pintar — tapi yang paling jimat masa.\n\nAutomation mana dalam stack korang yang masih \"bayar gaji\" sendiri?\n\n#AIAgents #Automation",
-     "card": null
+     "title": "2026 hampir habis. Masa tengok balik stack automation.",
+     "text": "2026 hampir habis. Masa tengok balik stack automation.\n\nRamai tahun ni beli \"AI agent yang buat semua\". Tapi dalam Stack Overflow Developer Survey 2026, antara developer yang guna workflow automation tahun lepas: Make 39%, n8n 33%, Zapier 19%. Cuma 26.2% developer guna AI agents atau automated workflows.\n\nThread r/Entrepreneur bulan Disember kata terus terang (100 upvotes): alat yang kekal ialah yang boring. Yang flashy, kebanyakannya tinggal separuh jalan.\n\nJadi automation yang kekal bukan yang paling pintar, tapi yang paling jimat masa.\n\nAutomation mana dalam stack korang yang masih berbaloi setiap bulan?\n\n#AIAgents #Automation",
+     "card": "assets/2026-12-04/card-1.jpg"
     },
     {
      "n": 2,
-     "title": "Menariknya, ramai kata coding agents akan \"bunuh\" n8n. Data 2026 kata sebaliknya.",
-     "text": "Menariknya, ramai kata coding agents akan \"bunuh\" n8n. Data 2026 kata sebaliknya.\n\nn8n tumbuh 6x users dan 10x revenue dalam 2025. Setakat 3 Disember 2026, repo GitHub-nya ada 212,916 stars — #6 dalam carta AI GitHub — dan 100M+ Docker pulls. Selepas pelaburan strategik SAP Mei 2026, valuation mencecah $5.2 bilion. ARR dah lepasi $100M dan syarikat dah profitable (CEO, September 2026), dengan 1.7 juta monthly builders dan 1,400+ enterprise customers. Menjelang akhir 2025, lebih 80% workflow di platform melibatkan fitur AI.\n\nDan yang paling saya suka: Community Edition self-host adalah free dengan unlimited executions. VPS kecil €4–12 sebulan; kalau pilih cloud, Starter €20 dan Pro €50 sebulan.\n\nPendek kata, free self-host dulu — naik pangkat bila betul-betul perlu.\n\nNak bina apa dengan n8n tahun ni?\n\n#n8n #OpenSource",
-     "card": null
+     "title": "Ramai kata coding agents akan \"bunuh\" n8n. Data 2026 kata sebaliknya.",
+     "text": "Ramai kata coding agents akan \"bunuh\" n8n. Data 2026 kata sebaliknya.\n\nn8n tumbuh 6x users dan 10x revenue dalam 2025. Setakat 3 Disember 2026, repo GitHub-nya ada 212,916 stars, #6 dalam carta AI GitHub, dengan 100M+ Docker pulls. Selepas pelaburan strategik SAP pada Mei 2026, valuationnya mencecah $5.2 bilion. ARR dah lepasi $100M dan syarikat dah profitable (CEO, September 2026), dengan 1.7 juta monthly builders dan 1,400+ enterprise customers. Menjelang akhir 2025, lebih 80% workflow di platform melibatkan fitur AI.\n\nYang paling saya suka: Community Edition self-host free dengan unlimited executions. VPS kecil berkisar €4 hingga €12 sebulan; kalau pilih cloud, Starter €20 dan Pro €50 sebulan.\n\nFree self-host dulu. Naik pangkat bila betul-betul perlu.\n\nApa yang korang nak automate dengan n8n tahun ni?\n\n#n8n #OpenSource",
+     "card": "assets/2026-12-04/card-2.jpg"
     },
     {
      "n": 3,
-     "title": "So, 38% perniagaan Malaysia dah guna AI secara konsisten pada 2026 — naik dari 27% pada 20",
-     "text": "So, 38% perniagaan Malaysia dah guna AI secara konsisten pada 2026 — naik dari 27% pada 2025 (kajian AWS/Strand Partners, Ogos 2026). Tapi 67% daripadanya masih guna AI untuk basic tasks sahaja, dan cuma 16% ada strategi AI formal. Budget 2027 pula memperuntukkan RM30 juta melalui MDEC untuk bantu 4,000 MSME adop AI.\n\nTapi ada satu lagi realiti: menurut Axios (Disember 2026), 99% syarikat yang guna AI agents pernah alami failure atau near-miss dalam setahun. 53% pula pernah ada insiden signifikan — dedahan data, privacy, atau tindakan yang salah. Kajian Nylas Disember 2026 (1,026 responden): 54% kata agent pernah buat silap di organisasi mereka dalam 90 hari lepas.\n\nContoh paling jelas: September 2026, satu agent akaun (Mandiant) membuat lebih 15,000 panggilan API dalam sejam — menjana bil cloud kira-kira $50,000.\n\nThe real question is: sebelum bagi agent akses ke production, guardrail apa yang wajib ada?\n\n#AIAgents #MSME",
-     "card": null
+     "title": "38% perniagaan Malaysia dah guna AI secara konsisten pada 2026, naik dari 27% tahun 2025 (",
+     "text": "38% perniagaan Malaysia dah guna AI secara konsisten pada 2026, naik dari 27% tahun 2025 (kajian AWS/Strand Partners, Ogos 2026). Tapi 67% daripadanya masih guna AI untuk basic tasks sahaja, dan cuma 16% ada strategi AI formal. Budget 2027 pula memperuntukkan RM30 juta melalui MDEC untuk bantu 4,000 MSME adop AI.\n\nTapi ada satu realiti lain. Menurut Axios (Disember 2026), 99% syarikat yang guna AI agents pernah alami failure atau near-miss dalam setahun. 53% pernah ada insiden signifikan, sama ada dedahan data atau tindakan yang salah. Kajian Nylas Disember 2026 (1,026 responden): 54% kata agent pernah buat silap di organisasi mereka dalam 90 hari lepas.\n\nContoh paling jelas: September 2026, satu agent akaun (laporan Mandiant) membuat lebih 15,000 panggilan API dalam sejam dan menjana bil cloud kira-kira $50,000.\n\nSebelum bagi agent akses ke production, guardrail apa yang wajib ada?\n\n#AIAgents #MSME",
+     "card": "assets/2026-12-04/card-3.jpg"
     }
    ]
   },
