@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:00:01",
+ "updated": "2026-12-04T09:30:01",
  "tabs": {
   "briefing": {
    "date": "2026-12-04",
@@ -7,7 +7,26 @@
   },
   "drafts": {
    "date": "2026-12-04",
-   "items": []
+   "items": [
+    {
+     "n": 1,
+     "title": "Ada satu perubahan senyap dalam mesyuarat kita tahun ni. Bot AI dah masuk dan semua orang ",
+     "text": "Ada satu perubahan senyap dalam mesyuarat kita tahun ni. Bot AI dah masuk dan semua orang dah terima ia ada.\n\nData minggu 16 November 2026: 78% organisasi dah guna sekurang-kurangnya satu app AI meeting, naik dari 73.9% setahun lalu. Granola paling mengejut, dari 8.9% ke 27.1% organisasi dalam masa setahun. Plaud pun dari 12.6% ke 29.1%. Otter pula turun dari 36.3% ke 30%.\n\nDi US pula, 1 dalam 3 pekerja bergaji (33.4%) pernah ada notetaker AI dalam mesyuarat mereka tahun 2026.\n\nKalau bos tiba-tiba kata \"mesyuarat ni direkod oleh AI\", itu dah bukan berita besar.\n\n#produktiviti #AITools",
+     "card": "assets/2026-12-04/card-1.jpg"
+    },
+    {
+     "n": 2,
+     "title": "Desember memang bulan Wrapped. Spotify Wrapped 2026 dah drop pada 2 Disember. Tapi dalam c",
+     "text": "Desember memang bulan Wrapped. Spotify Wrapped 2026 dah drop pada 2 Disember. Tapi dalam calendar pun ada \"wrapped\" sendiri yang kita jarang tengok balik.\n\nAngka tahun 2026: pekerja pengetahuan purata ada 21.7 mesyuarat setiap minggu (Laxis). Purata pula 15.8 jam seminggu dihabiskan dalam mesyuarat (Reclaim.ai), dan 69.9% menghabiskan 10 jam atau lebih setiap minggu. Sebanyak 76% kata mereka berasa penat pada hari yang sarat dengan mesyuarat.\n\nOwl Labs pula mendapati 38% pekerja di US mengalami meeting fatigue: 45% kata mesyuarat terlalu panjang, 41% kata terlalu banyak, dan 39% kata ia sebenarnya boleh jadi email sahaja.\n\nSebelum cuti tahun baru: berapa jam minggu ini yang betul-betul memberikan hasil?\n\n#deepwork #meeting",
+     "card": "assets/2026-12-04/card-2.jpg"
+    },
+    {
+     "n": 3,
+     "title": "Tahun 2026 nampaknya tahun unsubscribe. Menurut Zuora, 47% pengguna dah cancel sekurang-ku",
+     "text": "Tahun 2026 nampaknya tahun unsubscribe. Menurut Zuora, 47% pengguna dah cancel sekurang-kurangnya satu langganan tahun ini, naik dari 31% pada 2024. Sebanyak 41% pula mengaku rasa subscription fatigue, dan 42% masih membayar untuk servis yang sudah tidak digunakan.\n\nTapi ada satu kategori yang paling tahan bertahan: app produktiviti. Kadar pembatalan untuk SaaS dan tools produktiviti paling rendah pada 22% berbanding kategori lain.\n\nSebabnya masuk akal. Pekerja hanya dapat 2 hingga 3 jam masa fokus betul-betul (deep work) setiap hari (laporan Hubstaff 2026 merangkumi lebih 140,000 pekerja), dan context switching boleh memakan sehingga 40% daripada masa produktif kita (APA). Tools yang betul-betul menjimatkan masa itulah yang orang kekalkan.\n\nSebelum tahun baru bermula, audit langganan anda. Kalau ia tidak menjimatkan masa atau tidak memberikan hasil, ia calon untuk di-cancel.\n\n#produktiviti #yearend",
+     "card": "assets/2026-12-04/card-3.jpg"
+    }
+   ]
   },
   "shopee": {
    "date": "2026-12-04",
