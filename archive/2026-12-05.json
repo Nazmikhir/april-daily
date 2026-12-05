@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:00:01",
+ "updated": "2026-12-05T11:30:01",
  "tabs": {
   "briefing": {
    "date": "2026-12-05",
@@ -10,21 +10,21 @@
    "items": [
     {
      "n": 1,
-     "title": "Draft 1 (RAW) — AI adoption gap",
-     "text": "# Draft 1 (RAW) — AI adoption gap\n\nSo, kajian AWS/Strand Partners Ogos 2026 kata 38% perniagaan di Malaysia sekarang guna sekurang-kurangnya satu alat AI secara konsisten — naik dari 27% pada 2025 dan 20% pada 2024.\n\nTapi tengok lebih dalam: 67% daripada yang guna AI ni masih guna untuk tugasan asas sahaja, dan hanya 16% ada strategi formal untuk kembangkan AI merentasi perniagaan. Sementara itu, kajian Xero pada 1,033 MSME mendapati 81% dah memperkenalkan sekurang-kurangnya satu bentuk AI.\n\nMaksudnya mudah: ramai dah mula guna AI, tapi ramai juga yang guna tanpa pelan. Guna AI tanpa strategi ni macam beli treadmill tapi tak pernah pakai.\n\n#MalaysiaTech #AI",
-     "card": null
+     "title": "Draft 1 (FINAL, humanized) — AI adoption gap",
+     "text": "# Draft 1 (FINAL, humanized) — AI adoption gap\n\n38% perniagaan di Malaysia kini guna sekurang-kurangnya satu alat AI secara konsisten, naik dari 27% tahun lepas (kajian AWS/Strand Partners, Ogos 2026).\n\nTengok lebih dalam: 67% daripada mereka masih guna AI untuk tugasan asas sahaja, dan hanya 16% ada strategi formal. Kajian Xero pada 1,033 MSME pula mendapati 81% sudah memperkenalkan sekurang-kurangnya satu bentuk AI.\n\nGuna AI tanpa strategi ni macam beli treadmill tapi tak pernah pakai.\n\n#MalaysiaTech #AI\n\n---\nSumber angka: AWS/Strand Partners \"Unlocking Malaysia's AI Potential 2026\" (Aug 2026, n=1,000; via NST 27 Aug 2026 & The Edge 5 Dis 2026) — 38%/27%, 67% asas, 16% strategi. Xero survey (18 Nov 2025, n=1,033 MSME; via The Edge 5 Dis 2026) — 81%.",
+     "card": "assets/2026-12-05/card-1.jpg"
     },
     {
      "n": 2,
-     "title": "Draft 2 (RAW) — Budget 2027 + deal flow",
-     "text": "# Draft 2 (RAW) — Budget 2027 + deal flow\n\nBudget 2027 letak RM450 juta untuk bangunkan startup — Jelawang Capital (Khazanah) dan Dana Perintis (KWAP) akan labur jumlah itu, menurut ucapan bajet PM pada 9 Oktober 2026. Cradle Fund pula dapat RM41 juta untuk grants prototaip dan komersialisasi.\n\nDan RM30 juta dari MDEC pula untuk bantu 4,000 MSME mengguna AI dan automasi operasi mereka, sekali gus latih dan sahkan 5,000 profesional AI. Sasaran lebih besar: 200,000 tenaga mahir AI menjelang 2030.\n\nSementara itu, pasaran pun bergerak: Malaysia mencatat 37 urus niaga pembiayaan startup dalam sembilan bulan pertama 2026, naik dari 33 pada tempoh sama 2025, dengan jumlah dana AS$225.6 juta berbanding AS$218.8 juta tahun lalu — kedua terbesar di ASEAN selepas Singapura, menurut DealStreetAsia DATA VANTAGE Q3 2026. Hampir 75% dana itu masuk ke pusingan awal.\n\nKesimpulannya: wang memang ada. Soalannya sekarang ialah sama ada sampai kepada founder yang betul.\n\n#StartupMY #Budget2027",
-     "card": null
+     "title": "Draft 2 (FINAL, humanized) — Budget 2027 + deal flow",
+     "text": "# Draft 2 (FINAL, humanized) — Budget 2027 + deal flow\n\nBudget 2027 letak RM450 juta untuk startup: Jelawang Capital (Khazanah) dan Dana Perintis (KWAP), menurut ucapan bajet 9 Oktober 2026. Cradle pula dapat RM41 juta untuk grant prototaip dan komersialisasi.\n\nMDEC ada RM30 juta pula untuk bantu 4,000 MSME guna AI dan automasi, sekali gus latih 5,000 profesional AI. Sasaran negara: 200,000 tenaga mahir AI menjelang 2030.\n\nDeal flow pun sihat: 37 urus niaga pembiayaan startup dalam 9 bulan pertama 2026, naik dari 33 tahun lepas, dengan dana AS$225.6 juta berbanding AS$218.8 juta. Kedua terbesar di ASEAN selepas Singapura, dan hampir 75% dana masuk ke pusingan awal (DealStreetAsia DATA VANTAGE Q3 2026).\n\nWang memang ada. Soalannya: sampai tak ke founder yang betul?\n\n#StartupMY #Budget2027\n\n---\nSumber angka: ucapan Budget 2027 (mof.gov.my, 9 Okt 2026) — RM450jt, RM41jt, RM30jt/4,000 MSME/5,000 profesional, 200,000 sasaran. DealStreetAsia DATA VANTAGE SEA Deal Review Q3 2026 (2 Dis 2026) — 37 vs 33 deal, AS$225.6jt vs AS$218.8jt, ~75% pusingan awal.",
+     "card": "assets/2026-12-05/card-2.jpg"
     },
     {
      "n": 3,
-     "title": "Draft 3 (RAW) — Data centre cost vs AI hub",
-     "text": "# Draft 3 (RAW) — Data centre cost vs AI hub\n\nData centre baharu di Malaysia sekarang kenakan caj sambungan RM89.64 setiap kW — naik lebih 10 kali ganda daripada kadar lama RM8.50, menurut jawapan bertulis Kementerian Digital di Parlimen (3 Disember 2026). Projek baharu juga mesti guna sekurang-kurangnya 30% tenaga boleh baharu.\n\nData centre sekarang menyumbang kira-kira 7% daripada bekalan elektrik Semenanjung Malaysia.\n\nTetapi pelaburan tetap masuk: AWS komit AS$6 bilion sehingga 2037, dan Google pula pakej AS$15 bilion untuk 2027-2028. Kementerian Digital pula sasarkan Malaysia masuk top 10 dunia untuk kesediaan AI dan ekonomi digital menyumbang 30% kepada KDNK menjelang 2030, dalam pelan strategik 2026-2030.\n\nSo, Malaysia nak jadi hab AI serantau — cuma kos kuasa sekarang yang buat pelabur nak fikir dua kali.\n\n#DataCentre #AINation2030",
-     "card": null
+     "title": "Draft 3 (FINAL, humanized) — Data centre cost vs AI hub",
+     "text": "# Draft 3 (FINAL, humanized) — Data centre cost vs AI hub\n\nData centre baharu di Malaysia sekarang bayar RM89.64 setiap kW sambungan, naik lebih 10 kali ganda dari kadar lama RM8.50, kata Kementerian Digital dalam jawapan Parlimen bertarikh 3 Disember. Syarat baharu: sekurang-kurangnya 30% tenaga mesti dari sumber boleh baharu.\n\nData centre sekarang dah guna kira-kira 7% bekalan elektrik Semenanjung.\n\nTapi pelaburan tetap masuk: AWS komit AS$6 bilion sehingga 2037, Google pula AS$15 bilion untuk 2027-2028. Sasaran Kementerian Digital dalam pelan 2026-2030: Malaysia masuk top 10 dunia untuk kesediaan AI, dengan ekonomi digital mencecah 30% KDNK.\n\nMalaysia nak jadi hab AI. Cuma kos kuasa sekarang yang buat pelabur fikir dua kali.\n\n#DataCentre #AINation2030\n\n---\nSumber angka: Kementerian Digital jawapan Parlimen 3 Dis 2026 (via Malay Mail & FMT, 4 Dis 2026) — RM89.64/kW vs RM8.50, 30% boleh baharu, ~7% bekalan elektrik Semenanjung. Malay Mail 1 Dis 2026 — AWS AS$6B sehingga 2037. e27 (6 Nov 2026, Tracxn) — Google AS$15B 2027-28. PSKD 2026-2030 (27 Nov 2026, via The Star) — top 10 AI readiness, 30% KDNK.",
+     "card": "assets/2026-12-05/card-3.jpg"
     }
    ]
   },
