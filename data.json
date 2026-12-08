@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:00:01",
+ "updated": "2026-12-08T11:30:01",
  "tabs": {
   "briefing": {
    "date": "2026-12-08",
@@ -12,19 +12,19 @@
      "n": 1,
      "title": "Semalam, 7 Disember 2026, empat nama besar AI (OpenAI, Microsoft, Nvidia dan Notion) kelua",
      "text": "Semalam, 7 Disember 2026, empat nama besar AI (OpenAI, Microsoft, Nvidia dan Notion) keluarkan surat terbuka tentang \"interoperable context\". Maksudnya: skills, knowledge base dan dokumen yang korang bina dalam satu agent patut boleh beralih ke agent lain, tanpa perlu rebuild dari kosong.\n\nStandard yang dinamakan dalam surat tu: MCP, AGENTS.md, Agent Skills dan Agent Plugins. Yang kekal private ialah chat history dan memory setiap platform. Anthropic dan Google tak ada dalam senarai penandatangan.\n\nSebab tu, apa yang korang ajar agent korang (skills, notes, arahan) tak patut terkunci dalam satu apps sahaja. Context milik user, bukan platform.\n\nNota korang, skills korang: milik korang.\n\n#AIagents #PKM",
-     "card": null
+     "card": "assets/2026-12-08/card-1.jpg"
     },
     {
      "n": 2,
      "title": "Notion AI Meeting Notes dah mula menggunakan Standard credits bermula 1 Disember 2026. Ram",
      "text": "Notion AI Meeting Notes dah mula menggunakan Standard credits bermula 1 Disember 2026. Ramai yang tak perasan sampai bila-bila.\n\nKalau korang atas Business plan, $20/seat/bulan (annual billing): setiap seat dapat 1,500 Standard credits dan 500 Select credits sebulan. Plus plan pula $10/seat/bulan, tapi AI-nya cuma trial. Twist lain: ada akaun lama yang hilang diskaun legacy, dari $11.99 terus ke $24 sebulan pada renewal Disember.\n\nCheck baki credit korang sebelum meeting marathon bermula.\n\n#Notion #produktiviti",
-     "card": null
+     "card": "assets/2026-12-08/card-2.jpg"
     },
     {
      "n": 3,
      "title": "AI meeting notes memang makin popular, tapi free tier semuanya ada cap tersembunyi: Otter ",
      "text": "AI meeting notes memang makin popular, tapi free tier semuanya ada cap tersembunyi: Otter free cuma 300 min/bulan dengan cap 30 min setiap meeting (Pro $8.33/bulan annual); Granola free hanya simpan 30 hari history (Business $14/user/bulan); Fathom free memang unlimited recording, tapi AI summary cap 5 kali sebulan sahaja.\n\nSementara tu, Obsidian kekal free sepenuhnya dengan fail plain Markdown milik korang sendiri, dan Sync cuma $4/user/bulan. Tak ada vendor lock-in.\n\nAda satu thread di r/ObsidianMD (7 Dis) yang tanya soalan yang sama macam aku: kalau AI yang tulis semua nota untuk kita, adakah nota tu masih bernilai?\n\nFriction bukan musuh. Ia yang buatkan nota melekat.\n\n#meetingnotes #PKM",
-     "card": null
+     "card": "assets/2026-12-08/card-3.jpg"
     }
    ]
   },
