@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:00:01",
+ "updated": "2026-12-11T11:30:01",
  "tabs": {
   "briefing": {
    "date": "2026-12-11",
@@ -7,7 +7,26 @@
   },
   "drafts": {
    "date": "2026-12-11",
-   "items": []
+   "items": [
+    {
+     "n": 1,
+     "title": "DRAF FINAL 1 (humanized) — Data center loan stall",
+     "text": "DRAF FINAL 1 (humanized) — Data center loan stall\n\nPinjaman AS$6.6 bilion untuk data center di Malaysia tiba-tiba stall - dan puncanya bukan bank tempatan.\n\nUS kuatkuatkuasakan peraturan baharu pada 19 November 2026: chip AI maju perlu lesen eksport sebelum dihantar ke Malaysia, Singapura, Indonesia, Thailand dan Brazil. Data center yang lease compute kepada syarikat China macam ByteDance, Alibaba dan Tencent pula kena lesen khas dalam 90 hari (Bloomberg, 26 Nov 2026).\n\nBank besar terus bertindak: Citi, Standard Chartered, JPMorgan dan bank utama Singapura mula review semua pinjaman data center. Bridge Data Centres (Bain Capital) yang ada fasiliti di Malaysia dengan klien termasuk ByteDance - pinjaman AS$6.6B mereka ditangguh. Keseluruhannya, empat pinjaman bernilai AS$7.8B terjejas (Bloomberg/TechTimes, 27 Nov 2026).\n\nKonteks tempatan: kita dah tarik RM385.7 bilion pelaburan data center dari 2021 hingga separuh pertama 2026. Setakat November 2026, 55 daripada 117 projek dah beroperasi (Malay Mail, 6 Dis 2026).\n\nHub AI bukan free - ia bergantung pada siapa yang kawal chip.\n\n#MalaysiaTech #DataCenter",
+     "card": "assets/2026-12-11/card-1.jpg"
+    },
+    {
+     "n": 2,
+     "title": "DRAF FINAL 2 (humanized) — Funding startup MY year-end 2026",
+     "text": "DRAF FINAL 2 (humanized) — Funding startup MY year-end 2026\n\nStartup Malaysia sepanjang 2026 dah kumpul sekurang-kurangnya AS$234.7 juta dalam 15 round. Disember pun masih ada gerak.\n\n24Local (7 Dis 2026) senaraikan 15 round ekuiti yang didedahkan antara 1 Januari hingga 7 Disember 2026, bernilai sekurang-kurangnya AS$234.7M (anggaran RM977.9M). Yang terbesar: respond.io dengan AS$62.5M Series B (Camber Partners, Jun 2026), diikuti Teleport AS$50M (Januari) dan Carsome lebih AS$30M (Mac). Tiga round terbesar itu sahaja sudah merangkumi 61% daripada jumlah.\n\nBulan ini: Atome dilaporkan mengumpul AS$170M pada 9 Disember (e27). Dana Penjana Nasional pula kini ada 8 fund manager VC dengan saiz indikatif RM1.57 bilion, dan kerajaan match sehingga RM600M secara 1:1 dalam program RM1.2B (The Edge, 10 Dis 2026). Iris Capital lancarkan venture debt fund pertama Malaysia bernilai RM160M (The Edge, 11 Dis 2026).\n\nModal memang ada. Soalan seterusnya: nak buat apa dengannya.\n\n#StartupMY",
+     "card": "assets/2026-12-11/card-2.jpg"
+    },
+    {
+     "n": 3,
+     "title": "DRAF FINAL 3 (humanized) — Data center boom: harga air & letrik",
+     "text": "DRAF FINAL 3 (humanized) — Data center boom: harga air & letrik\n\nData center boom di Malaysia nampak hebat atas kertas. Tapi ada satu bil yang jarang orang sebut: air dan letrik.\n\nSetakat Januari 2026, data center di Johor, Selangor dan Negeri Sembilan guna kira-kira 28.68 juta liter air sehari. Unjuran 2025 hingga 2030 pula mencecah 445.04 juta liter sehari (The Edge, 10 Dis 2026). Dari segi tenaga: Petra unjur permintaan puncak data center Semenanjung mencecah 8,391MW menjelang 2030 - Johor 4,420MW, Selangor 1,480MW (Malay Mail, 6 Dis 2026).\n\nPelaburan tetap masuk besar: RM385.7 bilion pelaburan data center dari 2021 hingga separuh pertama 2026, dengan 27 projek bernilai RM225.97 bilion diluluskan bawah Data Centre Task Force sehingga Julai 2026. Google komit tambahan AS$15B (Malay Mail, 6 Dis 2026). Setakat November 2026, 55 daripada 117 projek dah beroperasi.\n\nRM385.7B masuk - tapi kuasa dan air kena ada jawapan sebelum 2030.\n\n#DigitalMalaysia",
+     "card": "assets/2026-12-11/card-3.jpg"
+    }
+   ]
   },
   "shopee": {
    "date": "2026-12-10",
