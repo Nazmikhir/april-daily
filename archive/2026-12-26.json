@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:00:02",
+ "updated": "2026-12-26T11:30:01",
  "tabs": {
   "briefing": {
    "date": "2026-12-25",
@@ -11,20 +11,20 @@
     {
      "n": 1,
      "title": "Draf 1 — FINAL",
-     "text": "# Draf 1 — FINAL\n\nAI agents dah jadi benda biasa untuk perniagaan kecil.\n\nTinjauan Gusto (Disember 2026): 67% perniagaan kecil guna alat AI. 28% dah guna AI agents, 29% lagi nak cuba. Julai 2025 baru 17% - meaning adoption naik hampir dua kali dalam semalam.\n\nSalesforce pun tanya 3,100 pemimpin SME: separuh kata dah guna agents, 94% jangka dalam dua tahun.\n\nJadi soalan bukan \"kalau nak guna\". Soalan dia workflow mana dulu.\n\n#AIagents #SME",
-     "card": null
+     "text": "# Draf 1 — FINAL\n\nAI agents dah jadi benda biasa untuk perniagaan kecil.\n\nTinjauan Gusto (Disember 2026): 67% perniagaan kecil guna alat AI. 28% dah guna AI agents, 29% lagi nak cuba. Julai 2025 baru 17% - meaning adoption naik lebih separuh dalam semalam.\n\nSalesforce pun tanya 3,100 pemimpin SME: separuh kata dah guna agents, 94% jangka dalam dua tahun.\n\nJadi soalan bukan \"kalau nak guna\". Soalan dia workflow mana dulu.\n\n#AIagents #SME",
+     "card": "assets/2026-12-26/card-1.jpg"
     },
     {
      "n": 2,
      "title": "Draf 2 — FINAL",
      "text": "# Draf 2 — FINAL\n\nBerapa jam seminggu you habiskan untuk email, meeting, report, follow-up client?\n\nBreakdown yang tular tahun ni kata 7 workflow automation boleh kurangkan ~24 jam admin seminggu jadi ~4 jam.\n\nSatu solopreneur di Dubai track sendiri 4 workflow: 11 jam seminggu hilang dari senarai kerja manual. Blog writing dia 210 minit jadi 45 minit.\n\nTak perlu buat semua sekali gus. Satu workflow paling menyakitkan dulu, automate, ukur.\n\n#automasi #produktiviti",
-     "card": null
+     "card": "assets/2026-12-26/card-2.jpg"
     },
     {
      "n": 3,
      "title": "Draf 3 — FINAL",
      "text": "# Draf 3 — FINAL\n\nHeadline \"50% perniagaan kecil guna AI agents\" tu betul. Tapi tak lengkap.\n\nSalesforce survey 50%, SBE Council survey 58% - kedua-dua vendor yang ada apa nak jual. Data Census/Fed pula: firma bawah 20 pekerja, 17% guna AI apa pun, dan hanya 6% automate workflow tanpa sentuhan manusia.\n\nSatu aggregator kumpulkan 63 angka survey 2026: lingkungan 6% hingga 86%, bergantung pada definisi \"agent\".\n\nHype agent nyata - perbincangan \"shadow company\" Anthropic kat HN pun 102 points. Cuma bezakan demo dari deployment harian.\n\n#AIagents #data",
-     "card": null
+     "card": "assets/2026-12-26/card-3.jpg"
     }
    ]
   },
